@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: charming-nisha-3f562e5a40-srv
+  namespace: apps-dev
+spec:
+  selector:
+    app: charming-nisha-3f562e5a40
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: NodePort
